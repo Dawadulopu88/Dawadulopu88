@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00F5A0&height=200&section=header&text=Md.%20Daudul%20Islam%20Opu&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SQA%20Engineer%20%7C%20Test%20Automation%20%7C%20Backend%20%7C%20IoT%20%26%20Robotics&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00F5A0&height=200&section=header&text=Md.%20Daudul%20Islam%20Opu&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SQA%20Engineer%20%7C%20Test%20Automation%20%7C%20Backend%20%7C%20IoT%20and%20Robotics&descAlignY=55&descSize=18&v=2" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=SQA+Engineer+%E2%80%94+Breaking+things+so+they+don't+break+in+production;Selenium+Test+Automation;Learning+Node.js+%26+Express.js+Backend;Arduino+%7C+IoT+%7C+Robotics+%7C+Networking;Debug+code+by+day%2C+debug+circuits+by+night+%F0%9F%A4%96&font=Fira%20Code&center=true&width=700&height=45&color=00F5A0&vCenter=true&pause=1200&size=22&duration=3000" />
+<img src="https://readme-typing-svg.demolab.com/?lines=SQA+Engineer+%7C+Breaking+things+before+production+does;Selenium+Test+Automation;Learning+Node.js+and+Express.js;Arduino+%7C+IoT+%7C+Robotics+%7C+Networking;Debug+code+by+day%2C+debug+circuits+by+night&font=Fira%20Code&center=true&width=700&height=45&color=00F5A0&vCenter=true&pause=1200&size=22&duration=3000" />
 
 <br/>
 
