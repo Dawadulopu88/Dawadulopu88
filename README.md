@@ -150,24 +150,12 @@ Circuits, sensors and small robots with **Arduino** and **Raspberry Pi**, plus a
 ## 📊 GitHub Stats
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Dawadulopu88&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00F5A0&icon_color=00F5A0" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dawadulopu88&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5A0" />
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=Dawadulopu88&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&title_color=00F5A0&icon_color=00F5A0" />
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Dawadulopu88&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5A0" />
 </div>
 
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=Dawadulopu88&theme=tokyonight&hide_border=true&ring=00F5A0&fire=00F5A0" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dawadulopu88&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
-</div>
-
-<br/>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Dawadulopu88&theme=onedark&no-frame=true&no-bg=true&margin-w=4" />
 </div>
 
 <br/>
@@ -188,9 +176,6 @@ Circuits, sensors and small robots with **Arduino** and **Raspberry Pi**, plus a
 <br/>
 
 <div align="center">
-
-### ✍️ Random Dev Quote
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 
 ### ⚡ Fun Fact
 **I debug code by day and debug circuits by night.** Half CSE coder, half hardware whisperer 🤖🔌
