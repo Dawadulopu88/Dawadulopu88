@@ -42,7 +42,7 @@ Outside of work, I like to tinker with hardware too: **Arduino, IoT, Robotics an
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,py,html,react,angular,django,bootstrap,mysql,mongodb,sqlite,firebase,docker,git,github,aws,gcp,cloudflare,arduino,raspberrypi,selenium,jira,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,py,html,react,django,bootstrap,mysql,sqlite,firebase,git,github,arduino,selenium,figma&theme=dark" />
 
 </div>
 
@@ -54,12 +54,8 @@ Outside of work, I like to tinker with hardware too: **Arduino, IoT, Robotics an
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberry-pi&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-049fd9?style=for-the-badge&logo=cisco&logoColor=black)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
